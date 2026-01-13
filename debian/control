@@ -1,4 +1,4 @@
-Source: io.github.ellie-commons.wingpanel-indicator-onething
+Source: io.github.elly-code.wingpanel-indicator-onething
 Section: x11
 Priority: optional
 Maintainer: Stella <teamcons.carrd.co>
@@ -10,9 +10,9 @@ Build-Depends: debhelper (>= 10.5.1),
                meson (>= 0.58),
                valac (>= 0.40.0)
 Standards-Version: 1.0.0
-Homepage: https://github.com/ellie-commons/wingpanel-indicator-onething
+Homepage: https://github.com/elly-code/wingpanel-indicator-onething
 
-Package: io.github.ellie-commons.wingpanel-indicator-onething
+Package: io.github.elly-code.wingpanel-indicator-onething
 Architecture: any
 Version: 1.2.0
 Depends: ${misc:Depends}, ${shlibs:Depends}, indicator-application

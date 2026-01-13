@@ -3,7 +3,7 @@
   <h1 align="center">One Thing</h1>
   <h3 align="center">Simply display some text in the elementary OS top bar</h3>
     <a href="https://elementary.io">
-      <img src="https://ellie-commons.github.io/community-badge.svg" alt="Made for elementary OS">
+      <img src="https://elly-code.github.io/community-badge.svg" alt="Made for elementary OS">
     </a>
 </div>
 
@@ -28,13 +28,13 @@ Install the deb file in release to install
 You can change text from commandline:
 
 ```bash
-gsettings set io.github.ellie_commons.indicator-onething text "whatever"
+gsettings set io.github.elly_code.indicator-onething text "whatever"
 ```
 
 And align the text in the entry box to: left, center, right
 
 ```bash
-gsettings set io.github.ellie_commons.indicator-onething position center
+gsettings set io.github.elly_code.indicator-onething position center
 ```
 
 

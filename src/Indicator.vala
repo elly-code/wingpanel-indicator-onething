@@ -33,7 +33,7 @@ public class onething.Indicator : Wingpanel.Indicator {
         Intl.bind_textdomain_codeset (GETTEXT_PACKAGE, "UTF-8");
         Intl.textdomain (GETTEXT_PACKAGE);
 
-        settings = new GLib.Settings ("io.github.ellie_commons.indicator-onething");
+        settings = new GLib.Settings ("io.github.elly_code.indicator-onething");
         settings.bind ("visible", this, "visible", GLib.SettingsBindFlags.DEFAULT);
     }
 
