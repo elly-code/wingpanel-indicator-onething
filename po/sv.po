@@ -1,0 +1,31 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the onething-indicator package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: onething-indicator\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-12 01:04+0200\n"
+"PO-Revision-Date: 2026-01-14 15:53+0100\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
+"Language-Team: Swedish\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.8\n"
+
+#: src/Indicator.vala:44
+msgid "Click to change displayed text"
+msgstr "Klicka för att ändra visad text"
+
+#: src/Indicator.vala:59
+msgid "Click to paste from clipboard"
+msgstr "Klicka för att klistra in från urklipp"
+
+#: src/Indicator.vala:101
+msgid "One Thing!"
+msgstr "En sak!"
