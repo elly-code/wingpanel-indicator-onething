@@ -47,6 +47,18 @@ public class onething.Indicator : Wingpanel.Indicator {
 
             settings.bind ("text", label, "text", GLib.SettingsBindFlags.DEFAULT);
             settings.changed["text"].connect_after (on_settings_changed);
+
+
+            var gesture_click = new Gtk.GestureMultiPress (label) {
+                button = Gdk.BUTTON_MIDDLE
+            };
+
+            gesture_click.pressed.connect (() => {
+                on_paste_clicked ();
+                gesture_click.set_state (CLAIMED);
+                gesture_click.reset ();
+            });
+
         }
         return label;
     }

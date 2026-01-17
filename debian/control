@@ -14,7 +14,7 @@ Homepage: https://github.com/elly-code/wingpanel-indicator-onething
 
 Package: io.github.elly-code.wingpanel-indicator-onething
 Architecture: any
-Version: 1.2.0
+Version: 1.4.0
 Depends: ${misc:Depends}, ${shlibs:Depends}, indicator-application
 Enhances: io.elementary.wingpanel
 Description: Wingpanel Indicator onething
